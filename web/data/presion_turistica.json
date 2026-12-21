@@ -6,7 +6,7 @@
  "codigo_ine": "29069",
  "periodicidad": "mensual",
  "ultimo_periodo": "2026-10",
- "n_periodos": 119,
+ "n_periodos": 120,
  "cruces": [
   {
    "variable": "ndvi",
@@ -66,7 +66,7 @@
    0.7804,
    0.5042,
    0.2206,
-   0.0406
+   0.0517
   ]
  },
  "perfil_estacional_crudo": {
@@ -110,7 +110,7 @@
    33.7471,
    27.8411,
    21.775,
-   17.9263
+   18.1622
   ]
  },
  "coincidencias": {
@@ -1183,6 +1183,14 @@
    "plazas": null,
    "ndvi": null,
    "lst": 24.09
+  },
+  {
+   "periodo": "2026-12",
+   "pernoctaciones": null,
+   "viajeros": null,
+   "plazas": null,
+   "ndvi": null,
+   "lst": 20.05
   }
  ]
 }
