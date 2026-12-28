@@ -1,13 +1,13 @@
 # Observatorio de Sostenibilidad Territorial de Marbella
 
-[![Actualización semanal](https://github.com/JoseHino/observatorio-sostenibilidad-marbella/actions/workflows/weekly.yml/badge.svg)](https://github.com/JoseHino/observatorio-sostenibilidad-marbella/actions/workflows/weekly.yml)
-[![GitHub Pages](https://github.com/JoseHino/observatorio-sostenibilidad-marbella/actions/workflows/pages.yml/badge.svg)](https://github.com/JoseHino/observatorio-sostenibilidad-marbella/actions/workflows/pages.yml)
+[![Actualización semanal](https://github.com/AMMAConsulting/observatorio-sostenibilidad-marbella/actions/workflows/weekly.yml/badge.svg)](https://github.com/AMMAConsulting/observatorio-sostenibilidad-marbella/actions/workflows/weekly.yml)
+[![GitHub Pages](https://github.com/AMMAConsulting/observatorio-sostenibilidad-marbella/actions/workflows/pages.yml/badge.svg)](https://github.com/AMMAConsulting/observatorio-sostenibilidad-marbella/actions/workflows/pages.yml)
 
 Indicadores ambientales del término municipal de Marbella (código INE 29069) derivados de
 fuentes de observación de la Tierra y series estadísticas oficiales, publicados como sitio
 estático.
 
-**Sitio publicado: <https://josehino.github.io/observatorio-sostenibilidad-marbella/>**
+**Sitio publicado: <https://ammaconsulting.github.io/observatorio-sostenibilidad-marbella/>**
 
 ## El hallazgo
 
