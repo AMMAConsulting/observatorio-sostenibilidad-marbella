@@ -5,24 +5,24 @@
  "municipio": "Marbella",
  "codigo_ine": "29069",
  "periodicidad": "mensual",
- "ultimo_periodo": "2026-10",
+ "ultimo_periodo": "2026-11",
  "n_periodos": 120,
  "cruces": [
   {
    "variable": "ndvi",
    "titulo": "NDVI medio municipal",
-   "n_meses_comunes": 104,
+   "n_meses_comunes": 105,
    "desde": "2018-01",
-   "hasta": "2026-10",
-   "correlacion_pearson": -0.705
+   "hasta": "2026-11",
+   "correlacion_pearson": -0.707
   },
   {
    "variable": "lst",
    "titulo": "Temperatura superficial terrestre",
-   "n_meses_comunes": 92,
+   "n_meses_comunes": 93,
    "desde": "2018-01",
-   "hasta": "2026-10",
-   "correlacion_pearson": 0.845
+   "hasta": "2026-11",
+   "correlacion_pearson": 0.846
   }
  ],
  "perfil_estacional_normalizado": {
@@ -37,7 +37,7 @@
    1.0,
    0.683,
    0.5658,
-   0.0926,
+   0.0979,
    0.0
   ],
   "ndvi": [
@@ -51,7 +51,7 @@
    0.0271,
    0.234,
    0.3807,
-   0.6993,
+   0.7217,
    0.9154
   ],
   "lst": [
@@ -65,8 +65,8 @@
    1.0,
    0.7804,
    0.5042,
-   0.2206,
-   0.0517
+   0.2116,
+   0.0439
   ]
  },
  "perfil_estacional_crudo": {
@@ -81,7 +81,7 @@
    345828.3333,
    260533.0,
    229001.6667,
-   101687.625,
+   103113.4444,
    76763.25
   ],
   "ndvi": [
@@ -95,7 +95,7 @@
    0.3998,
    0.4311,
    0.4533,
-   0.5015,
+   0.5049,
    0.5342
   ],
   "lst": [
@@ -109,8 +109,8 @@
    38.4444,
    33.7471,
    27.8411,
-   21.775,
-   18.1622
+   21.5825,
+   17.9967
   ]
  },
  "coincidencias": {
@@ -1178,11 +1178,13 @@
   },
   {
    "periodo": "2026-11",
-   "pernoctaciones": null,
-   "viajeros": null,
-   "plazas": null,
-   "ndvi": null,
-   "lst": 24.09
+   "pernoctaciones": 114520.0,
+   "viajeros": 39113.0,
+   "plazas": 11129.0,
+   "ndvi": 0.5353,
+   "lst": 22.55,
+   "pernoctaciones_por_plaza_dia": 0.338,
+   "provisional": true
   },
   {
    "periodo": "2026-12",
@@ -1190,7 +1192,7 @@
    "viajeros": null,
    "plazas": null,
    "ndvi": null,
-   "lst": 20.05
+   "lst": 18.56
   }
  ]
 }

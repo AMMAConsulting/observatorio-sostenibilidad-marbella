@@ -6,8 +6,8 @@
  "municipio": "Marbella",
  "codigo_ine": "29069",
  "periodicidad": "mensual",
- "ultimo_periodo": "2026-10",
- "n_periodos": 94,
+ "ultimo_periodo": "2026-11",
+ "n_periodos": 95,
  "n_huecos": 21,
  "serie": [
   {
@@ -549,9 +549,15 @@
   },
   {
    "periodo": "2026-10",
-   "valor": 31.424,
-   "mediana": 31.233,
+   "valor": 31.504,
+   "mediana": 31.321,
    "pixeles_validos": 17
+  },
+  {
+   "periodo": "2026-11",
+   "valor": 28.134,
+   "mediana": 29.159,
+   "pixeles_validos": 14
   }
  ]
 }

@@ -1228,24 +1228,24 @@
   },
   {
    "periodo": "2026-11",
-   "valor": 24.09,
-   "mediana": 23.98,
-   "p10": 22.16,
-   "p90": 26.18,
-   "amplitud_p10_p90": 4.02,
-   "n_escenas": 2,
-   "cobertura_pct": 94.0,
+   "valor": 22.55,
+   "mediana": 22.45,
+   "p10": 20.68,
+   "p90": 24.57,
+   "amplitud_p10_p90": 3.89,
+   "n_escenas": 3,
+   "cobertura_pct": 95.9,
    "escenas_descartadas": 1
   },
   {
    "periodo": "2026-12",
-   "valor": 20.05,
-   "mediana": 19.98,
-   "p10": 18.55,
-   "p90": 21.69,
-   "amplitud_p10_p90": 3.14,
-   "n_escenas": 1,
-   "cobertura_pct": 97.5,
+   "valor": 18.56,
+   "mediana": 18.5,
+   "p10": 17.13,
+   "p90": 20.17,
+   "amplitud_p10_p90": 3.04,
+   "n_escenas": 2,
+   "cobertura_pct": 93.8,
    "escenas_descartadas": 0
   }
  ]
