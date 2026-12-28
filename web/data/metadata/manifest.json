@@ -7,7 +7,7 @@
   "clima_aemet": {
     "estacion": "6083X",
     "n_periodos": 120,
-    "ultima_fecha_dato": "2026-10"
+    "ultima_fecha_dato": "2026-11"
   },
   "clorofila_litoral": {
     "hash_config": "64664145ebfbe092",

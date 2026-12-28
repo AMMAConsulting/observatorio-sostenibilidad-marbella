@@ -13,9 +13,9 @@
   "altitud_m": "2",
   "distancia_km": 5.8
  },
- "ultimo_periodo": "2026-10",
+ "ultimo_periodo": "2026-11",
  "n_periodos": 120,
- "n_huecos": 22,
+ "n_huecos": 21,
  "serie": [
   {
    "periodo": "2017-01",
@@ -837,8 +837,10 @@
   },
   {
    "periodo": "2026-11",
-   "valor": null,
-   "motivo": "la estación no registró dato ese mes"
+   "valor": 18.8,
+   "temperatura_maxima_media": 21.6,
+   "temperatura_minima_media": 16.0,
+   "precipitacion_mm": 117.0
   },
   {
    "periodo": "2026-12",
